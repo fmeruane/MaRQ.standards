@@ -6,11 +6,15 @@ Fuente: sitio web del estudio (`public_html`, `assets/site.css`, `assets/logo.sv
 
 Composición: **símbolo** (tres "M" encadenadas en diagonal, trazo único, monocromo) + **nombre** "MERUANE ARQUITECTOS" en Barlow, mayúsculas, en dos líneas a la derecha del símbolo **[WEB]**.
 
-| Versión | Uso | Archivo |
-|---|---|---|
-| Símbolo | Favicon, cajetín, pie de página, avatar | [`assets/logo-simbolo.svg`](assets/logo-simbolo.svg) **[WEB]** (viewBox 335,38 × 136,9; proporción ≈ 2,45:1) |
-| Símbolo + nombre (2 líneas) | Portadas, membrete, láminas | `[PENDIENTE]` generar SVG/PDF vectorial con el texto convertido a curvas |
-| Negativo | Fondos oscuros | Mismo SVG con relleno Papel `#E9E9E6` |
+Archivos en [`assets/logo/`](assets/logo/) (SVG vectorial, texto convertido a trazos, Barlow 400):
+
+| Versión | Uso | Positivo (`#141515`) | Negativo (`#E9E9E6`) |
+|---|---|---|---|
+| Horizontal | Membrete, portadas, láminas, firma | `logo-horizontal-pos.svg` | `logo-horizontal-neg.svg` |
+| Vertical | Portadas verticales, redes, carteles de obra | `logo-vertical-pos.svg` | `logo-vertical-neg.svg` |
+| Símbolo | Favicon, cajetín, pie de página, avatar | `logo-simbolo-pos.svg` | `logo-simbolo-neg.svg` |
+
+Generados con [`tools/generar_logo.py`](../tools/generar_logo.py) a partir del símbolo de la web y las proporciones de `site.css`. PDF/PNG para Office: exportar desde estos SVG.
 
 Geometría del bloque **[WEB]**:
 - Nombre en 2 líneas: `MERUANE` / `ARQUITECTOS`; la primera línea a 1,405× el cuerpo de la segunda; interlineado 0,93; tracking +0,04 em.
@@ -72,7 +76,6 @@ Uso de mayúsculas **[WEB]**: nombre del estudio, títulos de sección, tipolog�
 
 ## Preguntas
 
-1. ¿Hay un archivo vectorial del logo completo (símbolo + nombre) o lo genero desde la web?
-2. ¿Razón social en Chile (Meruane S.A.) y en España?
-3. ¿Hay equivalentes CMYK/Pantone para impresión?
-4. ¿Se confirma Barlow también para documentos y planos?
+1. ¿Razón social en Chile (Meruane S.A.) y en España?
+2. ¿Hay equivalentes CMYK/Pantone para impresión?
+3. ¿Se confirma Barlow también para documentos y planos?
