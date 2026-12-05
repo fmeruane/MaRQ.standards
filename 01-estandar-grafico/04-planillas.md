@@ -15,13 +15,13 @@ Aplica a: cuadros de superficies, presupuestos/mediciones, programas, honorarios
 
 | Elemento | Formato |
 |---|---|
-| Fuente | Texto (Inter/Arial) 10 pt; cabeceras 10 pt bold |
-| Cabecera de tabla | Fondo Negro MaRQ, texto blanco; fijar paneles |
+| Fuente | Texto (Barlow/Arial) 10 pt; cabeceras 10 pt bold |
+| Cabecera de tabla | Fondo Grafito, texto blanco; fijar paneles |
 | Celdas de entrada | Fondo amarillo claro `#FFF6D5` `[SUPUESTO]` — único lugar editable |
 | Celdas de fórmula | Sin fondo; protegidas |
 | Totales | Bold, filete superior 1 pt |
 | Alertas | Texto rojo `#C0392B` mediante formato condicional |
-| Bordes | Solo horizontales, Gris 30 |
+| Bordes | Solo horizontales, Línea |
 
 ## 3. Datos
 

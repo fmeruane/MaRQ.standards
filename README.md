@@ -1,6 +1,6 @@
 # MaRQ.standards
 
-Estándares de trabajo del estudio MaRQ (Chile / España), en Markdown.
+Estándares de trabajo de Meruane Arquitectos (Chile / España), en Markdown.
 
 | Carpeta | Contenido | Estado |
 |---|---|---|

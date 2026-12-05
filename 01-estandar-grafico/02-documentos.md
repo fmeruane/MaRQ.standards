@@ -10,7 +10,7 @@ Aplica a: cartas, propuestas de honorarios, memorias, informes técnicos, actas,
 | Márgenes | Sup. 25 · Inf. 20 · Int. 25 · Ext. 20 mm |
 | Columnas | 1 (texto) · 12 módulos para composición de imágenes |
 | Cabecera | Logo compacto izq. · código de proyecto + nombre der. (desde pág. 2) |
-| Pie | `MaRQ · [ciudad] · [web]` izq. · `pág. n / N` der. |
+| Pie | `Meruane Arquitectos · [ciudad] · [web]` izq. · `pág. n / N` der. |
 
 ## 2. Estilos (mapear a estilos nativos de Word/Docs)
 
@@ -21,12 +21,12 @@ Aplica a: cartas, propuestas de honorarios, memorias, informes técnicos, actas,
 | Título 2 | Títulos | 12 pt | Bold | 12 / 4 |
 | Título 3 | Texto | 10 pt | Bold | 8 / 2 |
 | Normal | Texto | 10 pt | Regular | 0 / 6 |
-| Pie de figura | Texto | 8 pt | Regular, Gris 70 | 4 / 10 |
+| Pie de figura | Texto | 8 pt | Regular, Grafito 2 | 4 / 10 |
 | Tabla | Texto | 8–9 pt | Regular | 0 / 0 |
 
 - Numeración de títulos: decimal (1, 1.1, 1.1.1).
 - Alineación: izquierda, sin justificar.
-- Tablas: sin líneas verticales; filete superior/inferior Negro 0,5 pt; interiores Gris 30 0,25 pt; cabecera en Gris 10.
+- Tablas: sin líneas verticales; filete superior/inferior Negro 0,5 pt; interiores Línea 0,25 pt; cabecera en Papel 2.
 
 ## 3. Estructura tipo
 

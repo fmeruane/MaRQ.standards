@@ -1,50 +1,68 @@
 # 01 · Identidad
 
+Fuente: sitio web del estudio (`public_html`, `assets/site.css`, `assets/logo.svg`, `manifest.webmanifest`), versión 2026-12. Lo que procede de la web se marca como **[WEB]**; las extensiones a impreso/planos, `[SUPUESTO]`.
+
 ## 1. Logotipo
+
+Composición: **símbolo** (tres "M" encadenadas en diagonal, trazo único, monocromo) + **nombre** "MERUANE ARQUITECTOS" en Barlow, mayúsculas, en dos líneas a la derecha del símbolo **[WEB]**.
 
 | Versión | Uso | Archivo |
 |---|---|---|
-| Principal (horizontal) | Portadas, cabeceras, láminas | `[PENDIENTE]` `marq_logo_h.svg` |
-| Compacta (símbolo/monograma) | Cajetín, favicon, avatar, pie de página | `[PENDIENTE]` `marq_logo_s.svg` |
-| Negativo | Fondos oscuros o fotográficos | `[PENDIENTE]` `marq_logo_h_neg.svg` |
+| Símbolo | Favicon, cajetín, pie de página, avatar | [`assets/logo-simbolo.svg`](assets/logo-simbolo.svg) **[WEB]** (viewBox 335,38 × 136,9; proporción ≈ 2,45:1) |
+| Símbolo + nombre (2 líneas) | Portadas, membrete, láminas | `[PENDIENTE]` generar SVG/PDF vectorial con el texto convertido a curvas |
+| Negativo | Fondos oscuros | Mismo SVG con relleno Papel `#E9E9E6` |
+
+Geometría del bloque **[WEB]**:
+- Nombre en 2 líneas: `MERUANE` / `ARQUITECTOS`; la primera línea a 1,405× el cuerpo de la segunda; interlineado 0,93; tracking +0,04 em.
+- El símbolo va de la altura de mayúsculas de la línea 1 a la línea base de la línea 2; separación símbolo–texto ≈ 0,42 em.
 
 Reglas:
-- Formatos maestros: SVG + PDF vectorial. PNG solo para web/Office (300 ppp, fondo transparente).
-- Área de respeto: altura de la "M" en los cuatro lados `[SUPUESTO]`.
-- Tamaño mínimo: 25 mm impreso / 120 px pantalla (horizontal); 8 mm / 32 px (compacta) `[SUPUESTO]`.
-- No: deformar, cambiar color fuera de la paleta, sombras, contornos, colocar sobre fondos con bajo contraste.
-- Grafía en texto corrido: **MaRQ** `[VERIFICAR]` (mayúsculas/minúsculas tal cual el repo).
+- Maestros en SVG + PDF vectorial; PNG solo para Office (300 ppp, fondo transparente).
+- Color: solo Grafito o Papel (negativo). Nunca en acento ni en degradado.
+- Área de respeto: altura de la línea 2 del nombre en los cuatro lados `[SUPUESTO]`.
+- Tamaño mínimo del símbolo: 12 mm de ancho impreso / 48 px pantalla `[SUPUESTO]`.
+- No deformar, rotar, contornear, sombrear ni recomponer el bloque.
+- Nombre en texto corrido: **Meruane Arquitectos** **[WEB]**.
 
 ## 2. Color
 
-Paleta base `[SUPUESTO]` — reemplazar por la del estudio si existe.
+Paleta **[WEB]** (variables CSS del sitio). Concepto: hormigón y grafito.
 
-| Rol | Nombre | HEX | RGB | CMYK aprox. | Uso |
+| Rol | Nombre | Variable web | HEX | RGB | Uso |
 |---|---|---|---|---|---|
-| Primario | Negro MaRQ | `#1A1A1A` | 26 26 26 | 0 0 0 95 | Texto, logo, líneas |
-| Fondo | Blanco | `#FFFFFF` | 255 255 255 | 0 0 0 0 | Fondo general |
-| Neutro 1 | Gris 70 | `#4D4D4D` | 77 77 77 | 0 0 0 80 | Texto secundario |
-| Neutro 2 | Gris 30 | `#B3B3B3` | 179 179 179 | 0 0 0 35 | Líneas auxiliares, tablas |
-| Neutro 3 | Gris 10 | `#EDEDED` | 237 237 237 | 0 0 0 8 | Fondos de tabla, bloques |
-| Acento | `[PENDIENTE]` | `#______` | — | — | 1 dato o elemento por página como máximo |
+| Fondo | Papel | `--paper` | `#E9E9E6` | 233 233 230 | Fondo de presentaciones y láminas (pantalla) |
+| Fondo 2 | Papel 2 | `--paper-2` | `#DCDCD8` | 220 220 216 | Bloques, cabeceras de tabla claras |
+| Texto | Grafito | `--ink` | `#141515` | 20 21 21 | Texto, logo, líneas principales |
+| Texto 2 | Grafito 2 | `--ink-2` | `#5A5D5B` | 90 93 91 | Texto secundario, pies, existente |
+| Línea | Línea | `--line` | `#BDBDB9` | 189 189 185 | Filetes, líneas auxiliares, rellenos de corte |
+| Acento | Acento | `--accent` | `#4F5A56` | 79 90 86 | Solo cotas, fechas, foco, etiquetas |
+| Acento s/oscuro | Acento claro | `--accent-v` | `#C4C9C5` | 196 201 197 | Acento sobre fondos oscuros |
+| Oscuro | Visor | `--viewer` | `#111212` | 17 18 18 | Fondos oscuros (visor de imágenes, separadores) |
 
 Reglas:
-- Contraste texto/fondo ≥ 4,5:1 (WCAG AA).
-- El acento nunca porta información única (debe leerse en B/N).
-- Planos: monocromo por defecto; color solo en planos de propuesta, demoliciones/obra nueva y coordinación (ver [05-planos.md](05-planos.md#colores-de-estado)).
+- Documentos impresos: fondo **blanco** (papel real), no `#E9E9E6`, para evitar tinta en toda la hoja `[SUPUESTO]`.
+- CMYK: `[PENDIENTE]` definir equivalentes con la imprenta; los valores RGB son la referencia.
+- Contraste texto/fondo ≥ 4,5:1 (WCAG AA). El acento nunca porta información única.
+- Planos: monocromo por defecto ([05-planos.md](05-planos.md#7-colores-de-estado)).
+- Modo oscuro web **[WEB]**: papel `#131313`, texto `#ECECEA`, acento `#B4BAB6` (solo pantalla).
+
+> Nota: en `site.css` el acento se comenta como "azul ultramar", pero `#4F5A56` es un gris verdoso. Se adopta el valor HEX.
 
 ## 3. Tipografía
 
-| Rol | Familia propuesta `[SUPUESTO]` | Alternativa de sistema | Uso |
-|---|---|---|---|
-| Títulos | Inter / Helvetica Neue | Arial | Portadas, títulos, láminas |
-| Texto | Inter | Arial | Documentos, planillas |
-| Planos | Arial Narrow / ISOCPEUR | Arial | Rotulación, cotas, cajetín |
-| Monoespaciada | JetBrains Mono | Consolas | Códigos, tablas técnicas |
+| Rol | Familia | Pesos | Alternativa de sistema | Origen |
+|---|---|---|---|---|
+| Títulos y texto | **Barlow** | 300 · 400 · 500 · 600 · 700 | Roboto → Helvetica Neue → Arial | **[WEB]** |
+| Etiquetas / datos (estilo "mono") | Barlow 500, MAYÚSCULAS, tracking +0,08 em | 500 | Roboto Mono | **[WEB]** |
+| Planos (rotulación, cotas) | Barlow (o Arial Narrow si el software no la gestiona) | 400 | Arial | `[SUPUESTO]` |
 
-Criterio: familias libres o de sistema para que cualquier colaborador (Chile/España, consultores externos) abra los archivos sin sustituciones.
+Barlow y Roboto son libres (SIL OFL / Apache): instalar en todos los equipos.
 
-Escala tipográfica (documentos, pt): 24 / 16 / 12 / 10 / 8. Interlineado 1,2–1,4.
+Escala web de 6 pasos **[WEB]** (base 16 px): XL 28–44 · L 22–28 · M 17–19 · Base 16 · S 13 · Etiqueta 11,5 px.
+
+Equivalente impreso `[SUPUESTO]` (pt): XL 24 · L 16 · M 12 · Base 10 · S 8 · Etiqueta 7 (mayúsculas).
+
+Uso de mayúsculas **[WEB]**: nombre del estudio, títulos de sección, tipologías y nombres de proyecto. Texto corrido siempre en minúscula y frase.
 
 ## 4. Imágenes e iconografía
 
@@ -54,7 +72,7 @@ Escala tipográfica (documentos, pt): 24 / 16 / 12 / 10 / 8. Interlineado 1,2–
 
 ## Preguntas
 
-1. ¿Existe logo vectorial? ¿Versiones horizontal / símbolo / negativo?
-2. ¿Hay colores corporativos definidos (HEX/Pantone)? ¿Color de acento?
-3. ¿Tipografías en uso hoy (licencias)? ¿Se acepta Inter o similar libre?
-4. ¿Cómo se escribe el nombre en texto corrido: MaRQ, MARQ, marq…? ¿Razón social distinta en Chile y España?
+1. ¿Hay un archivo vectorial del logo completo (símbolo + nombre) o lo genero desde la web?
+2. ¿"MaRQ" (nombre del repo) es una marca aparte, o todo se firma como Meruane Arquitectos? ¿Razón social en Chile (Meruane S.A.) y en España?
+3. ¿Hay equivalentes CMYK/Pantone para impresión?
+4. ¿Se confirma Barlow también para documentos y planos?

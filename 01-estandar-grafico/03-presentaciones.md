@@ -11,7 +11,7 @@
 
 Diapositivas maestras:
 1. **Portada**: imagen a sangre o fondo blanco, título, cliente, fecha, logo.
-2. **Separador de sección**: número + título, fondo Negro MaRQ o Gris 10.
+2. **Separador de sección**: número + título, fondo Grafito o Papel 2.
 3. **Texto + imagen** (6/6 o 4/8).
 4. **Imagen a sangre** con pie mínimo.
 5. **Plano**: fondo blanco, plano centrado, escala gráfica + norte obligatorios.

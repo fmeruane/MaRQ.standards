@@ -1,6 +1,6 @@
 # 06 · Nomenclatura de proyectos y archivos
 
-Base: ISO 19650-2 (convención de nombres), simplificada para un estudio pequeño `[SUPUESTO]`.
+Base: ISO 19650-2. El estudio ya la usa en proyectos BIM con mandante (p. ej. `CAPJ-ARIC02-BIM-ZZ-ZZ-MO-0001-ARQ`): cuando el mandante imponga su convención, manda la suya; para proyectos propios se usa la versión simplificada siguiente `[SUPUESTO]`.
 
 ## 1. Código de proyecto
 

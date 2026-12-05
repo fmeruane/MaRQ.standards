@@ -1,6 +1,6 @@
 # 05 · Planos
 
-Software base `[SUPUESTO]`: Revit (modelo + láminas) y AutoCAD/DWG para intercambio. Ajustar si es otro.
+Software base: Revit (versiones 2024–2026 instaladas en el equipo del estudio) + AutoCAD/DWG para intercambio; Twinmotion para visualización. Versión de trabajo `[PENDIENTE]`.
 
 ## 1. Formatos
 
@@ -37,7 +37,7 @@ Ancho 180 mm (cabe en A4 plegado), altura variable. Campos:
 | Firmas 🇪🇸 | Arquitecto (nombre, nº colegiado y Colegio), espacio para visado colegial |
 | Notas | Norte, "Cotas en metros salvo indicación", "No medir sobre plano" |
 
-Plantillas: `[PENDIENTE]` `MaRQ_A1_CL.rfa` / `MaRQ_A1_ES.rfa` (+ equivalentes DWG).
+Plantillas: `[PENDIENTE]` `MA_Cajetin_A1_CL.rfa` / `MA_Cajetin_A1_ES.rfa` (+ equivalentes DWG).
 
 ## 3. Escalas
 
@@ -72,7 +72,7 @@ Grosores para láminas a 1:50 / 1:100 `[SUPUESTO]`:
 | Límite de propiedad / línea oficial | Trazo-dos puntos | 0,35 | 0,35 |
 | Rasantes / distanciamientos 🇨🇱 | Trazo-punto | 0,25 | 0,25 |
 
-Rellenos de corte: sólido Gris 30 (1:100) o tramas por material (1:50 o menor).
+Rellenos de corte: sólido Línea (1:100) o tramas por material (1:50 o menor).
 
 ## 5. Texto y cotas
 
@@ -91,7 +91,7 @@ Norte, referencias de corte/elevación/detalle, etiquetas de puertas/ventanas, n
 
 | Estado | Color | Uso |
 |---|---|---|
-| Existente | Gris 70 | Rehabilitación |
+| Existente | Grafito 2 | Rehabilitación |
 | Demoler | Amarillo `#F2C200` 🇪🇸 / trazos rojo 🇨🇱 `[VERIFICAR práctica habitual]` | Planos de demolición |
 | Obra nueva | Rojo `#C0392B` o negro relleno | Planos de propuesta/estado reformado |
 | Modificación (revisión) | Nube de revisión + triángulo con nº | Toda revisión emitida |
