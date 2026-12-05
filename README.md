@@ -1,6 +1,6 @@
 # MaRQ.standards
 
-Estándares de trabajo de Meruane Arquitectos (Chile / España), en Markdown.
+Estándares de trabajo de Meruane Arquitectos (Chile / España), en Markdown. `MaRQ` es el prefijo de archivos del estudio, no la marca.
 
 | Carpeta | Contenido | Estado |
 |---|---|---|

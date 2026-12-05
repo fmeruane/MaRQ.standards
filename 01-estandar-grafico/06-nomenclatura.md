@@ -2,6 +2,15 @@
 
 Base: ISO 19650-2. El estudio ya la usa en proyectos BIM con mandante (p. ej. `CAPJ-ARIC02-BIM-ZZ-ZZ-MO-0001-ARQ`): cuando el mandante imponga su convención, manda la suya; para proyectos propios se usa la versión simplificada siguiente `[SUPUESTO]`.
 
+## 0. Prefijo MaRQ
+
+`MaRQ` identifica archivos propios del estudio. No es marca (la marca es Meruane Arquitectos) y no aparece en documentos de cara al cliente.
+
+| Uso | Ejemplo |
+|---|---|
+| Recursos del estudio (plantillas, familias, bloques, estilos) | `MaRQ_Cajetin_A1_CL.rfa`, `MaRQ_Plantilla_Informe.dotx` |
+| Campo *Originador* en nombres ISO 19650 | `26CL-03-MaRQ-ZZ-01-M3-A-0001` `[SUPUESTO]` |
+
 ## 1. Código de proyecto
 
 ```

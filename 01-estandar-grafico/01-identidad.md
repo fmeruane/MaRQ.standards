@@ -22,7 +22,7 @@ Reglas:
 - Área de respeto: altura de la línea 2 del nombre en los cuatro lados `[SUPUESTO]`.
 - Tamaño mínimo del símbolo: 12 mm de ancho impreso / 48 px pantalla `[SUPUESTO]`.
 - No deformar, rotar, contornear, sombrear ni recomponer el bloque.
-- Nombre en texto corrido: **Meruane Arquitectos** **[WEB]**.
+- Marca única: **Meruane Arquitectos** (texto corrido, firmas, portadas). `MaRQ` no es marca: es solo el prefijo de archivos del estudio ([06-nomenclatura.md](06-nomenclatura.md#0-prefijo-marq)).
 
 ## 2. Color
 
@@ -73,6 +73,6 @@ Uso de mayúsculas **[WEB]**: nombre del estudio, títulos de sección, tipolog�
 ## Preguntas
 
 1. ¿Hay un archivo vectorial del logo completo (símbolo + nombre) o lo genero desde la web?
-2. ¿"MaRQ" (nombre del repo) es una marca aparte, o todo se firma como Meruane Arquitectos? ¿Razón social en Chile (Meruane S.A.) y en España?
+2. ¿Razón social en Chile (Meruane S.A.) y en España?
 3. ¿Hay equivalentes CMYK/Pantone para impresión?
 4. ¿Se confirma Barlow también para documentos y planos?

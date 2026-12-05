@@ -37,7 +37,7 @@ Ancho 180 mm (cabe en A4 plegado), altura variable. Campos:
 | Firmas 🇪🇸 | Arquitecto (nombre, nº colegiado y Colegio), espacio para visado colegial |
 | Notas | Norte, "Cotas en metros salvo indicación", "No medir sobre plano" |
 
-Plantillas: `[PENDIENTE]` `MA_Cajetin_A1_CL.rfa` / `MA_Cajetin_A1_ES.rfa` (+ equivalentes DWG).
+Plantillas: `[PENDIENTE]` `MaRQ_Cajetin_A1_CL.rfa` / `MaRQ_Cajetin_A1_ES.rfa` (+ equivalentes DWG).
 
 ## 3. Escalas
 
